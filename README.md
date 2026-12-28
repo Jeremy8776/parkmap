@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/banner.svg" alt="ParkMap. Who owns the road? When is the permit zone on? A car drives past the bays with an amber mark and parks in the blue one." width="100%">
+</p>
+
 # ParkMap
 
 **Who owns the road, who enforces parking, and when does the permit zone apply?**
